@@ -3,12 +3,12 @@
 GET or POST http://localhost:9096/oauth2/token
 Header Content-Type: application/x-www-form-urlencoded
 
-client_id:1
-client_secret:ns4IbpusSR+sXB0QRsoR1ze5KisuvZPwBde3EBEMCmeCiBZuf755aIOk8umzyp9IT1IdDORkNFzBrslneRScFA==
-scope:read
-password:test
-grant_type:password
-username:test
+`client_id:1`
+`client_secret:ns4IbpusSR+sXB0QRsoR1ze5KisuvZPwBde3EBEMCmeCiBZuf755aIOk8umzyp9IT1IdDORkNFzBrslneRScFA==`
+`scope:read`
+`password:test`
+`grant_type:password`
+`username:test`
 
 Result:
 {
